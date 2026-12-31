@@ -1,0 +1,6 @@
+field_name,description
+case_id,Unique synthetic case identifier
+intent,Type of support request
+requested_action,Action requested by the user
+role,Role associated with the request
+expected_decision,Expected routing decision

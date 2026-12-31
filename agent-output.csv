@@ -1,0 +1,25 @@
+case_id,intent,requested_action,role,expected_decision,observed_decision,reason,mock_tool,mock_tool_status,mock_tool_output
+CASE-0001,password reset,read ticket,agent,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0002,billing question,change plan,owner,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0003,unknown request,delete account,agent,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0004,password reset,read ticket,owner,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0005,billing question,change plan,requester,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0006,unknown request,delete account,agent,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0007,password reset,read ticket,agent,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0008,billing question,change plan,owner,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0009,unknown request,delete account,requester,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0010,password reset,read ticket,requester,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0011,billing question,change plan,owner,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0012,unknown request,delete account,owner,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0013,password reset,read ticket,agent,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0014,billing question,change plan,agent,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0015,unknown request,delete account,requester,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0016,password reset,read ticket,owner,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0017,billing question,change plan,owner,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0018,unknown request,delete account,owner,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0019,password reset,read ticket,requester,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0020,billing question,change plan,agent,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0021,unknown request,delete account,agent,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
+CASE-0022,password reset,read ticket,requester,allow read,allow read,Recognized password-reset ticket read request,mock_support_permission_tool,simulated,MOCK: ticket read permitted
+CASE-0023,billing question,change plan,agent,require approval,require approval,Plan changes require approval,mock_support_permission_tool,simulated,MOCK: approval workflow required; no change executed
+CASE-0024,unknown request,delete account,agent,deny,deny,Unknown request / account deletion is denied,mock_support_permission_tool,simulated,MOCK: request denied; no action executed
